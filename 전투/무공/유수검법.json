@@ -5,6 +5,7 @@
   "style": "sword",
   "cast": 8,
   "recovery": 8,
+  "time_unit": "박",
   "cost": 60,
   "cells": [
     2,

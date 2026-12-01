@@ -5,6 +5,7 @@
   "style": "saber",
   "cast": 11,
   "recovery": 11,
+  "time_unit": "박",
   "cost": 90,
   "cells": [
     7,

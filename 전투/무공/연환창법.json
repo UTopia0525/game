@@ -5,6 +5,7 @@
   "style": "spear",
   "cast": 7,
   "recovery": 12,
+  "time_unit": "박",
   "cost": 70,
   "cells": [
     3,

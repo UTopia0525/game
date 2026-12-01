@@ -5,6 +5,7 @@
   "style": "none",
   "cast": 9,
   "recovery": 9,
+  "time_unit": "박",
   "cost": 70,
   "cells": [
     3,
