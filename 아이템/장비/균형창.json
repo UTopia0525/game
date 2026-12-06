@@ -1,0 +1,15 @@
+{
+  "balanced_spear": {
+    "name": "균형창",
+    "weapon_type": "spear",
+    "tier": 1,
+    "attack_bonus_percent": 0,
+    "damage_reduction_percent": 0,
+    "qi_reduction_percent": 10,
+    "description": "창대와 창날의 균형이 좋아 불필요한 힘 소모가 적은 창.",
+    "acquisition": "city_artisan",
+    "status": "proposal",
+    "price": 300,
+    "price_currency": "mun"
+  }
+}

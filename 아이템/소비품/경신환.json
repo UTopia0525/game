@@ -1,0 +1,20 @@
+{
+  "light_step_pill": {
+    "name": "경신환",
+    "grade": "low",
+    "primary_stat": "agility",
+    "permanent_stat_gains": {
+      "strength": 1,
+      "agility": 3,
+      "constitution": 1,
+      "inner": 1,
+      "insight": 0
+    },
+    "description": "몸의 긴장을 풀고 움직임을 가볍게 하는 담록색 환약. 풀잎처럼 산뜻한 향이 난다.",
+    "acquisition": "city_merchant",
+    "price": 100,
+    "status": "approved",
+    "max_lifetime_uses": 10,
+    "price_currency": "mun"
+  }
+}

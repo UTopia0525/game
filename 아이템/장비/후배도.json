@@ -1,0 +1,15 @@
+{
+  "thickback_saber": {
+    "name": "후배도",
+    "weapon_type": "saber",
+    "tier": 1,
+    "attack_bonus_percent": 10,
+    "damage_reduction_percent": 0,
+    "qi_reduction_percent": 0,
+    "description": "두꺼운 칼등으로 베는 순간에 무게를 실어 주는 도.",
+    "acquisition": "city_artisan",
+    "status": "proposal",
+    "price": 300,
+    "price_currency": "mun"
+  }
+}

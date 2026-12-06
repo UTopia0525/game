@@ -1,0 +1,15 @@
+{
+  "refined_sword": {
+    "name": "정련검",
+    "weapon_type": "sword",
+    "tier": 1,
+    "attack_bonus_percent": 5,
+    "damage_reduction_percent": 3,
+    "qi_reduction_percent": 0,
+    "description": "고르게 벼린 날과 안정적인 무게 중심을 갖춘 검.",
+    "acquisition": "city_artisan",
+    "status": "proposal",
+    "price": 300,
+    "price_currency": "mun"
+  }
+}

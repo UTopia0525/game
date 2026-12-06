@@ -1,0 +1,20 @@
+{
+  "bone_fortifying_pill": {
+    "name": "고골환",
+    "grade": "low",
+    "primary_stat": "constitution",
+    "permanent_stat_gains": {
+      "strength": 1,
+      "agility": 1,
+      "constitution": 3,
+      "inner": 1,
+      "insight": 0
+    },
+    "description": "뼈와 몸의 기초를 다지는 회백색 환약. 씹으면 쌉쌀한 맛이 오래 남는다.",
+    "acquisition": "city_merchant",
+    "price": 100,
+    "status": "approved",
+    "max_lifetime_uses": 10,
+    "price_currency": "mun"
+  }
+}
